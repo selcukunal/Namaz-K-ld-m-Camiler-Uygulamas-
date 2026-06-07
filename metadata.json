@@ -1,0 +1,6 @@
+{
+  "name": "Beykoz Cami Takipçisi",
+  "description": "Beykoz camilerindeki namazlarınızı takip edin, istatistiklerinizi ve ibadet geçmişinizi görüntüleyin.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
